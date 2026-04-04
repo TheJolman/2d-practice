@@ -1,24 +1,25 @@
-using System;
 using UnityEngine;
 using UnityEngine.InputSystem;
 
 public class PlayerScript : MonoBehaviour
 {
     [SerializeField]
+    private float moveSpeed = 5f;
+    [SerializeField]
     private CharacterController controller;
 
     private Vector2 _velocity;
-    
+
     // Start is called once before the first execution of Update after the MonoBehaviour is created
-    void Start()
+    private void Start()
     {
         
     }
 
     // Update is called once per frame
-    void Update()
+    private void Update()
     {
-        Vector2 input = Vector2.zero;
+        var input = Vector2.zero;
 
         if (Keyboard.current != null)
         {
@@ -33,6 +34,6 @@ public class PlayerScript : MonoBehaviour
 
     private void FixedUpdate()
     {
-        controller.Move(_velocity);
+        controller.Move(_velocity * (moveSpeed * Time.fixedDeltaTime));
     }
 }
