@@ -32,7 +32,7 @@ public class PlayerShooter : MonoBehaviour
         if (mouse.leftButton.wasPressedThisFrame)
         {
             var mousePos = mouse.position.ReadValue();
-            Debug.Log("Shooting bullet...");
+            // Debug.Log("Shooting bullet...");
             Shoot(mousePos);
         }
     }

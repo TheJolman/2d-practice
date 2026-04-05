@@ -170,6 +170,6 @@ MonoBehaviour:
   m_Script: {fileID: 11500000, guid: df1a6ed804fcbf44aaf71b66a4b9d9a6, type: 3}
   m_Name: 
   m_EditorClassIdentifier: '::'
-  speed: 1
-  lifetime: 10000
+  speed: 10
+  lifetime: 2
   rb: {fileID: 761854992462381421}

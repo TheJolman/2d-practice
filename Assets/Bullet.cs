@@ -12,7 +12,6 @@ public class Bullet : MonoBehaviour
 
     public void Launch(Vector2 dir)
     {
-        Debug.Log("Bullet launched");
         _direction = dir.normalized;
         _timer = lifetime;
         rb.linearVelocity = _direction * speed;
@@ -21,10 +20,9 @@ public class Bullet : MonoBehaviour
     void Update()
     {
         _timer -= Time.deltaTime;
-        if (_timer <= lifetime)
+        if (_timer <= 0)
         {
             Destroy(gameObject);
         }
-
     }
 }
