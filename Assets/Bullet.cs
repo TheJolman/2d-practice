@@ -2,7 +2,6 @@ using UnityEngine;
 
 public class Bullet : MonoBehaviour
 {
-
     [SerializeField] private float speed;
     [SerializeField] private float lifetime;
     [SerializeField] private Rigidbody2D rb;
@@ -14,6 +13,7 @@ public class Bullet : MonoBehaviour
     {
         _direction = dir.normalized;
         _timer = lifetime;
+        transform.up = _direction;
         rb.linearVelocity = _direction * speed;
     }
     
