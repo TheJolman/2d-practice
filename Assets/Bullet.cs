@@ -13,7 +13,7 @@ public class Bullet : MonoBehaviour
     {
         _direction = dir.normalized;
         _timer = lifetime;
-        transform.up = _direction;
+        transform.right = -_direction; // could also use `transform.Rotate(0, 0, 180)`
         rb.linearVelocity = _direction * speed;
     }
     
