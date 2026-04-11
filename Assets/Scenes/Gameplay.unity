@@ -392,12 +392,13 @@ PrefabInstance:
       propertyPath: m_Name
       value: Player
       objectReference: {fileID: 0}
-    m_RemovedComponents: []
+    m_RemovedComponents:
+    - {fileID: 3624310905010351058, guid: c1ecd83b946c0389ebd6aa56c6023b10, type: 3}
     m_RemovedGameObjects: []
     m_AddedGameObjects: []
     m_AddedComponents: []
   m_SourcePrefab: {fileID: 100100000, guid: c1ecd83b946c0389ebd6aa56c6023b10, type: 3}
---- !u!1001 &5371971575183286981
+--- !u!1001 &1624905130
 PrefabInstance:
   m_ObjectHideFlags: 0
   serializedVersion: 2
@@ -405,14 +406,6 @@ PrefabInstance:
     serializedVersion: 3
     m_TransformParent: {fileID: 0}
     m_Modifications:
-    - target: {fileID: 218037338219055214, guid: 0795d31dedfecffa880159cc28bafd3a, type: 3}
-      propertyPath: spawnRate
-      value: 5
-      objectReference: {fileID: 0}
-    - target: {fileID: 218037338219055214, guid: 0795d31dedfecffa880159cc28bafd3a, type: 3}
-      propertyPath: enemyPrefab
-      value: 
-      objectReference: {fileID: -2920038719774443299, guid: 16a4613c1e550c411afe2f4d6922d891, type: 3}
     - target: {fileID: 4911544797223124956, guid: 0795d31dedfecffa880159cc28bafd3a, type: 3}
       propertyPath: m_Name
       value: EnemySpawner
@@ -469,4 +462,4 @@ SceneRoots:
   - {fileID: 519420032}
   - {fileID: 619394802}
   - {fileID: 966370539}
-  - {fileID: 5371971575183286981}
+  - {fileID: 1624905130}
