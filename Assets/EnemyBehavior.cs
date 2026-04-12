@@ -25,7 +25,7 @@ public class EnemyBehavior : MonoBehaviour
         {
             yield return new WaitForSeconds(straightLineTime);
             _target = _playerTransform.position;
-            Debug.Log("Changing target position...");
+            // Debug.Log("Changing target position...");
         }
     }
 

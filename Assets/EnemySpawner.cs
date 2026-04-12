@@ -22,11 +22,9 @@ public class EnemySpawner : MonoBehaviour
     {
         while (true)
         {
-            Debug.Log($"Waiting for {secondsBetweenSpawns} seconds...");
             yield return new WaitForSeconds(secondsBetweenSpawns);
             if (_enemyCount < maxEnemies)
             {
-                Debug.Log("Spawning enemy...");
                 Spawn();
             }
         }

@@ -14,7 +14,7 @@ GameObject:
   - component: {fileID: 2053950109239444778}
   - component: {fileID: -1787891768765824844}
   - component: {fileID: 6657653366165924022}
-  m_Layer: 0
+  m_Layer: 3
   m_Name: Enemy
   m_TagString: Untagged
   m_Icon: {fileID: 0}
@@ -104,10 +104,11 @@ MonoBehaviour:
   m_GameObject: {fileID: 2898957745355483116}
   m_Enabled: 1
   m_EditorHideFlags: 0
-  m_Script: {fileID: 11500000, guid: dec2c81398696c5f699d1a0ddbe27753, type: 3}
+  m_Script: {fileID: 11500000, guid: 0a1aff5a998f2d22a8172b93602dc9b5, type: 3}
   m_Name: 
   m_EditorClassIdentifier: Assembly-CSharp::Enemy
-  rb: {fileID: 0}
+  speed: 0
+  straightLineTime: 0
 --- !u!50 &2053950109239444778
 Rigidbody2D:
   serializedVersion: 5

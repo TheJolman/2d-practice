@@ -50,5 +50,5 @@ MonoBehaviour:
   spawnCheckRadius: 0.75
   enemyLayer:
     serializedVersion: 2
-    m_Bits: 0
+    m_Bits: 8
   maxSpawnAttempts: 10
